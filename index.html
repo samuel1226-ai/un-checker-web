@@ -1,0 +1,375 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d6d6d; -webkit-text-stroke: #6d6d6d}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0000ff; -webkit-text-stroke: #0000ff}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6b0001; -webkit-text-stroke: #6b0001}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fb0007; -webkit-text-stroke: #fb0007}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4d5055; -webkit-text-stroke: #4d5055}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #18702b; -webkit-text-stroke: #18702b}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; min-height: 16.0px}
+    span.s1 {font-kerning: none; background-color: #ecf1f7}
+    span.s2 {font-kerning: none; color: #fb0007; background-color: #ecf1f7; -webkit-text-stroke: 0px #fb0007}
+    span.s3 {font-kerning: none; color: #2a2a2a; background-color: #ecf1f7; -webkit-text-stroke: 0px #2a2a2a}
+    span.s4 {font-kerning: none; color: #6b0001; background-color: #ecf1f7; -webkit-text-stroke: 0px #6b0001}
+    span.s5 {font-kerning: none; color: #000000; background-color: #ecf1f7; -webkit-text-stroke: 0px #000000}
+    span.s6 {font-kerning: none; color: #0000ff; background-color: #ecf1f7; -webkit-text-stroke: 0px #0000ff}
+    span.s7 {font-kerning: none; color: #6f0ec3; background-color: #ecf1f7; -webkit-text-stroke: 0px #6f0ec3}
+    span.s8 {font-kerning: none; color: #093c94; background-color: #ecf1f7; -webkit-text-stroke: 0px #093c94}
+    span.s9 {font-kerning: none; color: #18702b; background-color: #ecf1f7; -webkit-text-stroke: 0px #18702b}
+    span.s10 {font-kerning: none; color: #137646; background-color: #ecf1f7; -webkit-text-stroke: 0px #137646}
+    span.s11 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s4">html</span><span class="s5"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s1">"zh-Hant"</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s6">"UTF-8"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s5"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">title</span><span class="s3">&gt;</span><span class="s1">UN 制裁名單比對工具</span><span class="s3">&lt;/</span><span class="s4">title</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- 引入 React, Tailwind, XLSX, Fuse.js --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react@18/umd/react.production.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/@babel/standalone/babel.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.sheetjs.com/xlsx-0.20.0/package/dist/xlsx.full.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.basic.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s7">@import</span><span class="s5"> </span><span class="s8">url</span><span class="s5">(</span><span class="s1">'https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap'</span><span class="s5">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">body</span><span class="s1"> { </span><span class="s2">font-family:</span><span class="s1"> </span><span class="s9">'Inter'</span><span class="s1">, </span><span class="s8">sans-serif</span><span class="s1">; }</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* 自定義 Slider 樣式 */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">input</span><span class="s5">[</span><span class="s8">type</span><span class="s5">=</span><span class="s8">range</span><span class="s5">]</span><span class="s1">::-webkit-slider-thumb</span><span class="s5"> {</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">-webkit-appearance:</span><span class="s5"> </span><span class="s8">none</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s10">18px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s10">18px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s10">50%</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background:</span><span class="s1"> </span><span class="s8">#2563eb</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">cursor:</span><span class="s1"> </span><span class="s8">pointer</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s1"> </span><span class="s10">0</span><span class="s1"> </span><span class="s10">0</span><span class="s1"> </span><span class="s10">2px</span><span class="s1"> </span><span class="s8">rgba(</span><span class="s10">0</span><span class="s1">,</span><span class="s10">0</span><span class="s1">,</span><span class="s10">0</span><span class="s1">,</span><span class="s10">0.2</span><span class="s8">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s4">body</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-slate-50"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"root"</span><span class="s3">&gt;&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"text/babel"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const { useState, useEffect } = React;</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>// 自定義圖標組件 (取代外部 Lucide 依賴以解決 UMD 報錯)</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const Icon = ({ children, className = "w-5 h-5" }) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>{children}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/svg&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const SearchIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;circle cx="11" cy="11" r="8"/&gt;&lt;path d="m21 21-4.3-4.3"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const DownloadIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/&gt;&lt;polyline points="7 10 12 15 17 10"/&gt;&lt;line x1="12" x2="12" y1="15" y2="3"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const UploadIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/&gt;&lt;polyline points="17 8 12 3 7 8"/&gt;&lt;line x1="12" x2="12" y1="3" y2="15"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const FileCodeIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;polyline points="16 18 22 12 16 6"/&gt;&lt;polyline points="8 6 2 12 8 18"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const FileUpIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/&gt;&lt;polyline points="14 2 14 8 20 8"/&gt;&lt;path d="M12 18v-6"/&gt;&lt;path d="m9 15 3-3 3 3"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const CheckCircleIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/&gt;&lt;polyline points="22 4 12 14.01 9 11.01"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const AlertCircleIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;circle cx="12" cy="12" r="10"/&gt;&lt;line x1="12" x2="12" y1="8" y2="12"/&gt;&lt;line x1="12" x2="12.01" y1="16" y2="16"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const SettingsIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props}&gt;&lt;path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const LoaderIcon = (props) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>&lt;Icon {...props} className={`animate-spin ${props.className || ""}`}&gt;&lt;path d="M21 12a9 9 0 1 1-6.219-8.56"/&gt;&lt;/Icon&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>function App() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [status, setStatus] = useState('idle');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [errorMsg, setErrorMsg] = useState('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [fuzzyThreshold, setFuzzyThreshold] = useState(0.3);</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [unContent, setUnContent] = useState('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [unFileName, setUnFileName] = useState('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [searchTerms, setSearchTerms] = useState([]);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [searchFileName, setSearchFileName] = useState('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [results, setResults] = useState([]);</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const showError = (msg) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setErrorMsg(msg);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setStatus('error');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handleUnUpload = (e) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const file = e.target.files[0];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (!file) return;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const reader = new FileReader();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>reader.onload = (ev) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setUnContent(ev.target.result);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setUnFileName(file.name);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setResults([]);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setStatus('idle');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>reader.readAsText(file);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handleSearchUpload = (e) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const file = e.target.files[0];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (!file) return;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const ext = file.name.split('.').pop().toLowerCase();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const reader = new FileReader();</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (['xls', 'xlsx'].includes(ext)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>reader.onload = (ev) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>try {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const data = new Uint8Array(ev.target.result);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const wb = XLSX.read(data, {type: 'array'});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const json = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], {header: 1});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const terms = json.flat().map(v =&gt; String(v || "").trim()).filter(v =&gt; v);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>setSearchTerms(terms);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>setSearchFileName(file.name);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>setResults([]);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>} catch (err) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>showError("解析 Excel 失敗：" + err.message);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>reader.readAsArrayBuffer(file);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>reader.onload = (ev) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>let text = ev.target.result;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>if (ext.includes('htm')) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const doc = new DOMParser().parseFromString(text, 'text/html');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>text = doc.body.textContent || "";</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const terms = text.split(/\r?\n/).map(v =&gt; v.trim()).filter(v =&gt; v);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>setSearchTerms(terms);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>setSearchFileName(file.name);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>setResults([]);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>reader.readAsText(file);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const runAnalysis = () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (!unContent) return showError("請上傳制裁名單 (XML/HTML)");</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (searchTerms.length === 0) return showError("請上傳搜尋對象名單");</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setStatus('loading');</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setTimeout(() =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>try {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const parser = new DOMParser();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const xmlDoc = parser.parseFromString(unContent, "text/xml");</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const entities = [];</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const nameTags = ['FIRST_NAME', 'SECOND_NAME', 'THIRD_NAME', 'FOURTH_NAME', 'WHOLE_NAME', 'NAME'];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>nameTags.forEach(tag =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const els = xmlDoc.getElementsByTagName(tag);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>for (let i = 0; i &lt; els.length; i++) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>const val = els[i].textContent.trim();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>if (val) entities.push(val);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>});</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const uniqueNames = Array.from(new Set(entities)).map(n =&gt; ({name: n}));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const fuse = new Fuse(uniqueNames.length &gt; 0 ? uniqueNames : [{name: unContent}], {<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>keys: ['name'],<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>threshold: fuzzyThreshold,<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>includeScore: true<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>});</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>const final = searchTerms.map(term =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const termLower = term.toLowerCase();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const exact = unContent.toLowerCase().includes(termLower);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>if (exact) return { name: term, status: 'found', score: 100, msg: "精確匹配成功" };</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const fuzzy = fuse.search(term);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>if (fuzzy.length &gt; 0) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>const sim = Math.round((1 - fuzzy[0].score) * 100);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>return { name: term, status: 'found', score: sim, msg: `模糊匹配: "${fuzzy[0].item.name}"` };</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>return { name: term, status: 'not_found', score: 0, msg: "不在名單中" };</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>});</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>setResults(final);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>setStatus('success');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>} catch (e) {<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>showError("分析失敗: " + e.message);<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}, 300);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const downloadCSV = () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const header = "\ufeff搜尋對象,狀態,相似度,比對說明\n";</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const content = results.map(r =&gt;<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>`"${r.name}","${r.status === 'found' ? '命中' : '安全'}","${r.score}%","${r.msg}"`</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>).join("\n");</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const blob = new Blob([header + content], {type: 'text/csv;charset=utf-8'});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const a = document.createElement('a');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>a.href = URL.createObjectURL(blob);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>a.download = `分析報告_${new Date().toISOString().split('T')[0]}.csv`;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>a.click();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="max-w-4xl mx-auto p-4 md:p-8"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="bg-white rounded-[2.5rem] shadow-2xl p-6 md:p-10 border border-slate-100"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="flex items-center gap-5 mb-10"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="bg-blue-600 p-4 rounded-3xl shadow-xl shadow-blue-100"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;SearchIcon className="text-white w-8 h-8" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h1 className="text-3xl font-black text-slate-800 tracking-tight"&gt;UN 比對系統&lt;/h1&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-slate-400 font-bold uppercase text-[10px] tracking-widest"&gt;Sanctions List Compliance Checker&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="relative group"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;label className="block mb-3 text-xs font-black text-slate-500 uppercase tracking-wider"&gt;第一步：上傳制裁名單&lt;/label&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className={`relative p-8 border-2 border-dashed rounded-3xl transition-all ${unFileName ? 'bg-blue-50 border-blue-200' : 'bg-slate-50 border-slate-200 hover:border-blue-400'}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;input type="file" accept=".xml,.html,.htm" onChange={handleUnUpload} className="absolute inset-0 opacity-0 cursor-pointer z-10" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div className="flex flex-col items-center text-center"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;FileCodeIcon className={`w-10 h-10 mb-3 ${unFileName ? 'text-blue-500' : 'text-slate-300'}`} /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;p className="text-sm font-bold text-slate-700"&gt;{unFileName || "選擇 XML / HTML 檔案"}&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;p className="text-[10px] text-slate-400 mt-1"&gt;官方下載的 Consolidated List&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p8"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="relative group"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;label className="block mb-3 text-xs font-black text-slate-500 uppercase tracking-wider"&gt;第二步：上傳搜尋對象&lt;/label&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className={`relative p-8 border-2 border-dashed rounded-3xl transition-all ${searchFileName ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200 hover:border-emerald-400'}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;input type="file" accept=".csv,.txt,.xls,.xlsx,.html" onChange={handleSearchUpload} className="absolute inset-0 opacity-0 cursor-pointer z-10" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div className="flex flex-col items-center text-center"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;FileUpIcon className={`w-10 h-10 mb-3 ${searchFileName ? 'text-emerald-500' : 'text-slate-300'}`} /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;p className="text-sm font-bold text-slate-700"&gt;{searchFileName || "選擇 Excel / CSV / TXT"}&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;p className="text-[10px] text-slate-400 mt-1"&gt;您的客戶或目標清單 ({searchTerms.length} 筆)&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="bg-slate-900 rounded-[2rem] p-8 mb-10 text-white shadow-2xl"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="flex justify-between mb-6 items-center"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex items-center gap-3"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;SettingsIcon className="w-5 h-5 text-blue-400" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span className="font-bold"&gt;模糊比對靈敏度&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="bg-blue-600 px-3 py-1 rounded-full text-xs font-black"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>{Math.round((1 - fuzzyThreshold) * 100)}% 精確度要求</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;input<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>type="range" min="0.1" max="0.7" step="0.05"<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>value={fuzzyThreshold}<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>onChange={(e) =&gt; setFuzzyThreshold(parseFloat(e.target.value))}<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>className="w-full h-1.5 bg-slate-700 rounded-lg appearance-none cursor-pointer mb-2"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>/&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="flex justify-between text-[10px] font-black text-slate-500 uppercase"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;寬鬆比對&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;嚴謹比對&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>{status === 'error' &amp;&amp; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="mb-8 p-5 bg-red-50 border border-red-100 rounded-3xl flex items-center gap-4 text-red-600 font-bold"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;AlertCircleIcon className="w-6 h-6 flex-shrink-0" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span className="text-sm"&gt;{errorMsg}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>)}</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>onClick={runAnalysis}<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>disabled={status === 'loading'}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>className="w-full py-5 bg-blue-600 text-white font-black rounded-3xl shadow-2xl shadow-blue-200 hover:bg-blue-700 active:scale-[0.98] transition-all flex justify-center items-center gap-3 text-lg"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>{status === 'loading' ? &lt;LoaderIcon className="w-6 h-6"/&gt; : &lt;SearchIcon className="w-6 h-6"/&gt;}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>{status === 'loading' ? '正在分析大數據...' : '立即執行跨境比對'}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{results.length &gt; 0 &amp;&amp; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="mt-12 bg-white rounded-[2.5rem] shadow-2xl overflow-hidden border border-slate-100 animate-in fade-in slide-in-from-bottom-8 duration-700"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="p-8 bg-slate-50/80 border-b flex justify-between items-center backdrop-blur-md"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h3 className="font-black text-slate-800 text-xl"&gt;分析結果報告&lt;/h3&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-xs text-slate-400 font-bold uppercase mt-1"&gt;Found {results.filter(r=&gt;r.status==='found').length} potential matches&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>onClick={downloadCSV}<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>className="px-6 py-3 bg-white border border-slate-200 rounded-2xl text-xs font-black text-slate-600 flex items-center gap-2 hover:bg-slate-50 hover:shadow-lg transition-all"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;DownloadIcon className="w-4 h-4"/&gt; 匯出報表</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="overflow-x-auto"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;table className="w-full text-left"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;thead className="bg-slate-50/50 text-slate-400 text-[10px] uppercase font-black tracking-widest border-b"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;tr&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;th className="px-8 py-5"&gt;搜尋名單項目&lt;/th&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;th className="px-8 py-5 text-center"&gt;狀態 / 相似度&lt;/th&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;th className="px-8 py-5"&gt;詳細比對訊息&lt;/th&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;/tr&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/thead&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;tbody className="divide-y divide-slate-50"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>{results.map((r, i) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;tr key={i} className="group hover:bg-blue-50/30 transition-colors"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;td className="px-8 py-6"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;span className="font-bold text-slate-700"&gt;{r.name}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;/td&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;td className="px-8 py-6 text-center"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;div className="flex flex-col items-center gap-1"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;span className={`px-4 py-1.5 rounded-xl text-[10px] font-black border ${</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>r.status === 'found'<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>? 'bg-red-50 text-red-600 border-red-100 shadow-sm shadow-red-50'<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>: 'bg-emerald-50 text-emerald-600 border-emerald-100 shadow-sm shadow-emerald-50'</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>{r.status === 'found' ? `HIT 命中` : 'SAFE 安全'}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>{r.status === 'found' &amp;&amp; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>&lt;div className="w-16 h-1 bg-slate-100 rounded-full mt-1 overflow-hidden"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;div className="h-full bg-red-500" style={{width: `${r.score}%`}}&gt;&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;/td&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;td className="px-8 py-6"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;div className={`text-xs font-bold ${r.status === 'found' ? 'text-red-500' : 'text-slate-400'}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>{r.msg}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>{r.status === 'found' &amp;&amp; &lt;span className="ml-2 opacity-60 text-[10px]"&gt;({r.score}%)&lt;/span&gt;}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;/td&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;/tr&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>))}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/tbody&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/table&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p8"><span class="s11"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const root = ReactDOM.createRoot(document.getElementById('root'));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>root.render(&lt;App /&gt;);</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+</body>
+</html>
